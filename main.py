@@ -64,7 +64,7 @@ def initialize_market_data():
             }
             triangles.append(tri)
 
-            # Map the pairs to the triangle for instant $O(1)$ websocket lookups
+            # Map the pairs to the triangle for instant O(1) websocket lookups
             for p in [p1, p2, p3]:
                 if p not in pair_to_triangles:
                     pair_to_triangles[p] = []
